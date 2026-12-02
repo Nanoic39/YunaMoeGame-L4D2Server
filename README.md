@@ -1,7 +1,7 @@
 # 需要调整的配置
 ```bash
-1. 修改 server.cfg.example 为 server.cfg，根据里面的中文说明调整配置
-2. 
+1. 修改 left4dead2/cfg/server.cfg.example 为 server.cfg，根据里面的中文说明调整配置
+2. 修改 left4dead2/addons/sourcemod/configs/yuna_hostname.txt 内容为需要设置的服务器名称（支持中文）
 
 ```
 
